@@ -1,0 +1,97 @@
+.heroContainer {
+  width: 100%;
+  height: 75vh;
+  display: flex;
+  background-image: url(https://ng.jumia.is/cms/0-5-TechWeek/2026/Brand-day/12-march-itel/BD_BG_TAKEOVER.jpg);
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.left {
+  width: 17%;
+  height: 70%;
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 20px;
+
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 13px;
+    flex-direction: column;
+
+    li{
+        display: flex;
+        gap: 5px;
+    }
+  }
+}
+
+.middle {
+  width: 43%;
+  height: 70%;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    border-radius: 5px;
+  }
+}
+.previous {
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  border: none;
+}
+
+.next {
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  border: none;
+}
+
+.right {
+  width: 17%;
+  height: 70%;
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  p {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+  }
+
+  img {
+    width: 100%;
+    height: 50%;
+    background-size: cover;
+  }
+}

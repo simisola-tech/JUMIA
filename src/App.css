@@ -1,0 +1,29 @@
+/* import { GiCookingPot } from "react-icons/gi";
+import { GiSmartphone } from "react-icons/gi";
+import { GiLipstick } from "react-icons/gi";
+import { GoHome } from "react-icons/go";
+import { PiTelevisionSimple } from "react-icons/pi";
+import { PiShirtFoldedLight } from "react-icons/pi";
+import { CiApple } from "react-icons/ci";
+import { HiOutlineComputerDesktop } from "react-icons/hi2";
+import { PiBabyLight } from "react-icons/pi";
+import { LuGamepad2 } from "react-icons/lu";
+import { CiMusicNote1 } from "react-icons/ci";
+import { MdDevicesOther } from "react-icons/md";
+
+<div className='left'>
+        <ul>
+          <li><GiCookingPot />Appliances</li>
+          <li><GiSmartphone />Phones and Tablets</li>
+          <li><GiLipstick />Health & Beauty</li>
+          <li><GoHome />Home & Office</li>
+          <li><PiTelevisionSimple />Electronics</li>
+          <li><PiShirtFoldedLight />Fashion</li>
+          <li><CiApple />SuperMarket</li>
+          <li><HiOutlineComputerDesktop />Computing</li>
+          <li><PiBabyLight />Baby Products</li>
+          <li><LuGamepad2 />Games</li>
+          <li><CiMusicNote1 />Musical Instruments</li>
+          <li><MdDevicesOther />Other categories</li>
+        </ul>
+       </div> */
